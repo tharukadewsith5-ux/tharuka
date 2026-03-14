@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swimming Meet 2026</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(#003566,#0077b6,#00b4d8);
+color:white;
+min-height:100vh;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:50px;
+}
+
+header h1{
+font-size:55px;
+letter-spacing:3px;
+text-shadow:0 0 20px #00eaff;
+animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px #00eaff;}
+to{text-shadow:0 0 40px #00eaff;}
+}
+
+/* NAV */
+
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+background:rgba(255,255,255,0.1);
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#90e0ef;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:0.8;
+}
+
+/* EVENTS */
+
+.events{
+padding:80px 10%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+padding:30px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#caf0f8;
+}
+
+/* WAVE */
+
+.wave{
+position:fixed;
+bottom:0;
+width:100%;
+height:120px;
+background:rgba(255,255,255,0.15);
+border-radius:100% 100% 0 0;
+animation:wave 6s infinite linear;
+}
+
+@keyframes wave{
+0%{transform:translateX(0)}
+50%{transform:translateX(-40px)}
+100%{transform:translateX(0)}
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Swimming Championship 2026</h1>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Events</a>
+<a href="#">Schedule</a>
+<a href="#">Results</a>
+</nav>
+
+<section class="hero">
+<h2>Inter House Swimming Meet</h2>
+<p>Welcome to the official swimming competition event</p>
+</section>
+
+<section class="events">
+
+<div class="card">
+<h3>50m Freestyle</h3>
+<p>Junior and senior sprint race.</p>
+</div>
+
+<div class="card">
+<h3>100m Butterfly</h3>
+<p>High speed butterfly event.</p>
+</div>
+
+<div class="card">
+<h3>200m Freestyle</h3>
+<p>Long distance freestyle race.</p>
+</div>
+
+<div class="card">
+<h3>Relay Race</h3>
+<p>Team based swimming competition.</p>
+</div>
+
+</section>
+
+<div class="wave"></div>
+
+<footer>
+School Swimming Meet Event Page
+</footer>
+
+</body>
+</html>
